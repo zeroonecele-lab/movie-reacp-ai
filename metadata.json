@@ -1,0 +1,7 @@
+{
+  "name": "ZatLan AI (ဇာတ်လမ်း AI)",
+  "description": "The ultimate AI platform for Myanmar creators. Generate Burmese movie recaps, scriptwriting, and high-quality AI storytelling voices with natural narration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
